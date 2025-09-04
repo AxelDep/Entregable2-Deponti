@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de inscripción a materias</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Simulador de inscripción a materias</h1>
+    <p>Selecciona las materias a las que deseas inscribirte.</p>
+
+    <div id="materias-lista" class="materias"></div>
+
+    <h2>Materias inscritas</h2>
+    <ul id="materias-inscritas"></ul>
+
+    <button id="btn-resumen" class="btn">Ver resumen</button>
+  </div>
+
+  <div id="modalResumen" class="modal">
+    <div class="modal-content">
+      <span id="cerrarModal" class="close">&times;</span>
+      <h2>Resumen de inscripción</h2>
+      <ul id="resumenLista"></ul>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+</body>
+</html>
